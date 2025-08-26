@@ -1,0 +1,470 @@
+:root {
+  --primary: #006699;
+  --secondary: #004466;
+  --light: #f5f7fa;
+  --white: #fff;
+  --dark: #333;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  background: var(--light);
+  color: var(--dark);
+}
+
+/* Header */
+.header {
+  background: var(--primary);
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+.header .logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+.nav a {
+  color: var(--white);
+  text-decoration: none;
+}
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: var(--white);
+}
+
+/* Hero */
+.hero {
+  background: #e0f7ff;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+.hero h1 { margin-bottom: .5rem; }
+
+/* Section */
+.section {
+  padding: 2rem;
+  background: var(--white);
+  margin: 1rem;
+  border-radius: 8px;
+}
+.section h2 { color: var(--primary); }
+
+/* Form */
+form {
+  display: grid;
+  gap: .8rem;
+}
+input, textarea {
+  padding: .6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+button {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  padding: .6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover { background: var(--secondary); }
+
+/* Footer */
+.footer {
+  background: var(--primary);
+  color: var(--white);
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav { display: none; flex-direction: column; background: var(--secondary); padding: 1rem; }
+  .nav.show { display: flex; }
+  .menu-toggle { display: block; }
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url('img/gerbang.jpg') no-repeat center center/cover; /* BIKIN FULL BACKGROUND */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+/* Overlay gelap biar teks jelas */
+.hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+/* Konten */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero-content .logo {
+  width: 200px; /* LOGO BISA DIPERBESAR */
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  line-height: 1.6;
+}
+.hero {
+  height: 100vh;
+  background: url('img/gerbang.jpeg') no-repeat center center;
+  background-size: cover;
+}
+.profil {
+  padding: 50px 10%;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.profil h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.profil p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.profil-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 50px;
+  text-align: left;
+}
+
+.profil-item a {
+  font-weight: bold;
+  font-size: 18px;
+  color: #3498db;
+  text-decoration: none;
+}
+
+.profil-item a:hover {
+  color: #21618c;
+}
+
+.profil-item p {
+  font-size: 14px;
+  color: #444;
+  margin: 5px 0 15px;
+}
+.visi-misi {
+  padding: 40px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.visi-misi h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.visi, .misi {
+  margin-bottom: 20px;
+}
+
+.visi h3, .misi h3 {
+  font-size: 22px;
+  color: #0056b3;
+  margin-bottom: 10px;
+}
+
+.visi p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.misi ul {
+  list-style: disc;
+  padding-left: 20px;
+  line-height: 1.8;
+  font-size: 16px;
+}
+.program-keahlian {
+  padding: 40px;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+.program-keahlian h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #0056b3;
+}
+
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.program-item {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.program-item:hover {
+  transform: translateY(-5px);
+}
+
+.program-item img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.program-item p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+.berita {
+  padding: 40px;
+  background: #fff;
+  border-radius: 12px;
+  margin-top: 40px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.berita h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #0056b3;
+}
+
+.berita-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.berita-item {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.berita-item h3 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.berita-item h3 a {
+  color: #0056b3;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.berita-item h3 a:hover {
+  color: #ff6600;
+}
+
+.berita-item .tanggal {
+  font-size: 14px;
+  color: #666;
+}
+/* === Kepala Sekolah === */
+.kepala {
+  padding: 40px 20px;
+  background: #f9fcff; /* warna latar belakang lembut */
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin: 40px auto;
+  max-width: 600px;
+}
+
+.kepala h3 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-weight: bold;
+  border-bottom: 2px solid #3498db;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+.head-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.head-info .avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 15px;
+  border: 4px solid #3498db;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.head-info .avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.head-info .name {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #2c3e50;
+}
+
+.head-info .role {
+  font-size: 16px;
+  color: #555;
+  font-style: italic;
+}
+/* === Berita === */
+.berita {
+  padding: 40px 20px;
+  background: #fff;
+}
+
+.berita h2 {
+  font-size: 24px;
+  color: #0d47a1;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.berita-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.berita-item {
+  display: flex;
+  align-items: flex-start;
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.berita-item:hover {
+  transform: translateY(-3px);
+}
+
+.berita-thumb {
+  flex: 0 0 120px;
+  height: 80px;
+  margin-right: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.berita-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.berita-content {
+  flex: 1;
+}
+
+.berita-content a {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1565c0;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.berita-content a:hover {
+  color: #0d47a1;
+  text-decoration: underline;
+}
+
+.berita-content .tanggal {
+  font-size: 14px;
+  color: #777;
+}
+nav a {
+  font-weight: bold;
+  text-transform: uppercase; /* Ubah jadi huruf besar semua */
+  color: white;              /* Biar kontras dengan background biru */
+  text-decoration: none;     /* Hilangkan underline */
+  margin: 0 15px;            /* Jarak antar menu */
+  display: inline-block;
+}
+
+nav a:hover {
+  color: yellow; /* Efek saat hover */
+}
+
